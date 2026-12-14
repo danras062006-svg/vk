@@ -1,0 +1,17 @@
+{
+  "$schema": "https://bridge.playgama.com/v2/stable/schema.json",
+  "publicToken": "cmx2af48s431dn50h41yks8zv",
+  "advertisement": {
+    "interstitial": {
+      "preloadOnStart": true
+    },
+    "rewarded": {
+      "preloadOnStart": true
+    },
+    "useBuiltInErrorPopup": true,
+    "backfillId": ""
+  },
+  "payments": [],
+  "leaderboards": [],
+  "sendAnalyticsEvents": true
+}
