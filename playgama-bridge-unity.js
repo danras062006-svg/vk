@@ -142,14 +142,14 @@ function initializeBridge() {
             }
 
             let unityLoader = document.createElement('script')
-            unityLoader.src = 'Build/VKBuild.loader.js'
+            unityLoader.src = 'Build/LD.loader.js'
             unityLoader.onload = () => {
                 createUnityInstance(
                     CANVAS,
                     {
-                        dataUrl: 'Build/VKBuild.data.unityweb',
-                        frameworkUrl: 'Build/VKBuild.framework.js.unityweb',
-                        codeUrl: 'Build/VKBuild.wasm.unityweb',
+                        dataUrl: 'Build/LD.data.unityweb',
+                        frameworkUrl: 'Build/LD.framework.js.unityweb',
+                        codeUrl: 'Build/LD.wasm.unityweb',
                         streamingAssetsUrl: 'StreamingAssets',
                         companyName: 'DefaultCompany',
                         productName: 'TabliL',
